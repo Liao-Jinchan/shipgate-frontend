@@ -1,0 +1,153 @@
+// 重置样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+}
+
+#app {
+  height: 100%;
+}
+
+// 布局样式
+.layout-container {
+  height: 100vh;
+  
+  .el-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #409EFF;
+    color: #fff;
+    
+    .header-left h2 {
+      margin: 0;
+    }
+    
+    .header-right {
+      .el-dropdown-link {
+        color: #fff;
+        cursor: pointer;
+      }
+    }
+  }
+  
+  .el-aside {
+    background-color: #545c64;
+  }
+  
+  .el-main {
+    padding: 20px;
+    background-color: #f5f5f5;
+  }
+}
+
+// 登录页样式
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+  .login-form {
+    width: 400px;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+      font-weight: 600;
+    }
+  }
+}
+
+// 卡片样式
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// 表格操作按钮样式
+.table-actions {
+  .el-button {
+    margin-right: 8px;
+    
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
+
+// 统计卡片样式
+.stats-card {
+  .card-content {
+    display: flex;
+    align-items: center;
+
+    .card-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+
+      .el-icon {
+        font-size: 30px;
+        color: #fff;
+      }
+    }
+
+    .card-info {
+      .card-title {
+        font-size: 14px;
+        color: #909399;
+        margin-bottom: 5px;
+      }
+
+      .card-value {
+        font-size: 24px;
+        font-weight: bold;
+        color: #303133;
+      }
+    }
+  }
+}
+
+// 表单样式
+.form-container {
+  .el-form {
+    max-width: 600px;
+  }
+}
+
+// 响应式设计
+@media (max-width: 768px) {
+  .layout-container {
+    .el-aside {
+      width: 64px !important;
+    }
+  }
+  
+  .stats-card .card-content {
+    flex-direction: column;
+    text-align: center;
+    
+    .card-icon {
+      margin-right: 0;
+      margin-bottom: 10px;
+    }
+  }
+}
